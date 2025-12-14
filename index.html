@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Low Tide 🌊</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div id="auth-screen">
+  <h1>Low Tide 🌊</h1>
+  <p class="subtitle">Quiet messages. Loud consequences.</p>
+
+  <input id="auth-user" placeholder="Choose a username" />
+
+  <div class="auth-buttons">
+    <button id="enter-btn">Enter</button>
+  </div>
+
+  <p id="auth-error"></p>
+</div>
+
+<div id="app" hidden>
+  <header>
+    <h2>Low Tide</h2>
+    <span id="user-label"></span>
+  </header>
+
+  <main>
+    <section class="panel chat">
+      <h3>Chat</h3>
+      <div id="messages"></div>
+
+      <div class="input-row">
+        <input id="msg-input" placeholder="Say something smart…" />
+        <button id="send-btn">Send</button>
+      </div>
+    </section>
+
+    <section class="panel side">
+      <div class="subpanel">
+        <h3>Bottles 🍾</h3>
+        <textarea id="bottle-input" placeholder="Throw a bottle into the void…"></textarea>
+        <button id="bottle-btn">Send Bottle</button>
+        <div id="bottle-feed"></div>
+      </div>
+
+      <div class="subpanel">
+        <h3>Polls 📊</h3>
+        <input id="poll-q" placeholder="Poll question" />
+        <input id="poll-a" placeholder="Option A" />
+        <input id="poll-b" placeholder="Option B" />
+        <button id="poll-btn">Create Poll</button>
+        <div id="poll-feed"></div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="client.js"></script>
+</body>
+</html>
